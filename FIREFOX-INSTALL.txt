@@ -1,4 +1,4 @@
-X Country Withheld Viewer 0.1.6 — Firefox build
+X Country Withheld Viewer 0.1.8 — Firefox build
 
 This package is adapted from the supplied Chrome extension. The original
 JavaScript, UI, styles, icons, locales, provider endpoints, and behavior are
