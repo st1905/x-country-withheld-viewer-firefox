@@ -23,7 +23,8 @@
   ],
   "host_permissions": [
     "https://api.fxtwitter.com/*",
-    "https://mdfromx.com/*"
+    "https://mdfromx.com/*",
+    "https://xcopy.uk/*"
   ],
   "background": {
     "scripts": [
